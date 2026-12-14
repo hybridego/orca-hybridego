@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Orca Personal</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #60a5fa;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 2rem 1rem;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2rem;
+    }
+    h1 { margin: 0 0 0.5rem; font-size: 1.75rem; }
+    h2 { margin-top: 1.75rem; font-size: 1.1rem; }
+    p, li { color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .divider { border: 0; border-top: 1px solid var(--border); margin: 1.75rem 0; }
+    footer { margin-top: 2rem; font-size: 0.9rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Orca Personal</h1>
+    <p>
+      <strong>Orca Personal</strong>은 사용자의 개인 컴퓨터에서 실행되는 Orca 환경과 Google 계정을 안전하게 연결하기 위한 개인용 커넥터 애플리케이션입니다.
+    </p>
+    <h2>연동 범위 (한국어)</h2>
+    <ul>
+      <li>사용자가 직접 승인한 경우에 한해 <strong>Gmail</strong>, <strong>Calendar</strong>, <strong>Drive, Docs and Sheets</strong>와 연동합니다.</li>
+      <li>인증 정보와 접근 데이터는 사용자의 로컬 컴퓨터에만 보관되며 외부 서버로 전송하거나 제3자와 공유하지 않습니다.</li>
+    </ul>
+
+    <hr class="divider" />
+
+    <h2>Overview (English)</h2>
+    <p>
+      <strong>Orca Personal</strong> is a personal Google connector app running locally on the owner&#39;s computer within Orca to access <strong>Gmail</strong>, <strong>Calendar</strong>, and <strong>Drive, Docs and Sheets</strong>.
+    </p>
+    <p>
+      All credentials and accessed data remain strictly on the owner&#39;s local machine and are never stored on external servers or shared with third parties.
+    </p>
+
+    <footer>
+      <p>
+        <a href="/privacy">개인정보처리방침 / Privacy Policy</a>
+        &nbsp;·&nbsp;
+        문의 / Contact: <a href="mailto:hybridego@gmail.com">hybridego@gmail.com</a>
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
